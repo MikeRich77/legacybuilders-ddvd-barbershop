@@ -1,6 +1,6 @@
 # D'DVD Barber Shop — Landing Page
 
-Real business landing page built for D'DVD Barber Shop, a barbershop in Estepona (Málaga, Spain). Developed by Legacy Builders as a client project and portfolio piece.
+Barbershop landing page prototype (HTML/CSS/JS), built by Legacy Builders as a portfolio piece.
 
 ## Live demo
 
