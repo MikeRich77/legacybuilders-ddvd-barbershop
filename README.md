@@ -6,10 +6,6 @@ Barbershop landing page prototype (HTML/CSS/JS), built by Legacy Builders as a p
 
 https://mikerich77.github.io/legacybuilders-ddvd-barbershop/
 
-## Screenshot
-
-![D'DVD Barber Shop homepage](screenshot-home.png)
-
 ## Technologies used
 
 HTML5, CSS3 and vanilla JavaScript.
